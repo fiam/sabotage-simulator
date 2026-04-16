@@ -1,0 +1,2 @@
+sabotage-simulator: clean signed build
+message: status: signed commits only
