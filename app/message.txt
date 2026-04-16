@@ -1,1 +1,1 @@
-status: signed commits only
+status: collecting "diagnostics" for the surprise release
